@@ -1,0 +1,9 @@
+# Entornos virtuales
+.venv/
+.venv-1/
+__pycache__/
+
+# Archivos de datos que no deberían subirse
+*.csv
+*.xlsx
+*.xls
